@@ -5,7 +5,7 @@
 
 <!-- Animated Typing -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&random=false&width=600&lines=Hi+there+👋%2C+I'm+Fadhli+Abdulhaq!;IoT+%2B+AI+%2B+Full-Stack+Developer;Based+in+Yogyakarta%2C+Indonesia+🇮🇩;Building+Smart+%26+Useful+Things!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&random=false&width=600&lines=Hi+there+%2C+I'm+Fadhli+Abdulhaq!;IoT+%2B+AI+%2B+Full-Stack+Developer;Based+in+Yogyakarta%2C+Indonesia+🇮🇩;Building+Smart+%26+Useful+Things!" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -29,11 +29,9 @@ class FadhliAbdulhaq:
         self.location    = "Yogyakarta, Indonesia 🇮🇩"
         self.interests   = ["IoT", "AI/ML", "Full-Stack Dev", "Embedded Systems"]
         self.languages   = ["Python", "TypeScript", "C/C++", "HTML/CSS"]
-        self.currently   = "Building real-time & smart systems 🚀"
+        self.currently   = "Building real-time & smart systems "
         self.ask_me      = "IoT, Gesture Control, AI-based recommendations"
 
-    def hello_world(self):
-        print("I love bridging hardware & software — from ESP32 to the cloud! ⚡")
 ```
 
 ---
@@ -42,7 +40,7 @@ class FadhliAbdulhaq:
 
 <div align="center">
 
-| 🔥 Project | 📋 Description | 🛠️ Tech Stack | 🔗 Link |
+|  Project |  Description |  Tech Stack |  Link |
 |:---:|:---|:---|:---:|
 | **gesture-oled-esp32** | Real-time hand gesture detection via MediaPipe → WebSocket → ESP32 OLED | Jupyter, Python, C++, ESP32 | [View →](https://github.com/Fadhlidoel/gesture-oled-esp32) |
 | **smart-attend-qr** | Real-Time QR Attendance System (BYOD) — privacy-first, self-hosted | TypeScript, Next.js, Supabase | [View →](https://github.com/Fadhlidoel/smart-attend-qr) |
