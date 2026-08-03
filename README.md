@@ -4,9 +4,9 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:8b5cf6,100:06b6d4&height=200&section=header&text=Fadhli%20Abdulhaq&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=IoT%20%7C%20AI%2FML%20%7C%20Full-Stack%20Developer&descSize=20&descAlignY=60&descColor=c4b5fd" width="100%"/>
 
 <!-- Animated Typing -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&random=false&width=600&lines=Hi+there+%2C+I'm+Fadhli+Abdulhaq!;IoT+%2B+AI+%2B+Full-Stack+Developer;Based+in+Yogyakarta%2C+Indonesia+🇮🇩;Building+Smart+%26+Useful+Things!" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&random=false&width=600&lines=Hi+there%2C+I'm+Fadhli+Abdulhaq!;IoT+%2B+AI+%2B+Full-Stack+Developer;Based+in+Yogyakarta%2C+Indonesia;Building+Smart+%26+Useful+Things!" alt="Typing SVG" />
+
+<br/>
 
 <br/>
 
@@ -42,8 +42,8 @@ class FadhliAbdulhaq:
 
 |  Project |  Description |  Tech Stack |  Link |
 |:---:|:---|:---|:---:|
-| **gesture-oled-esp32** | Real-time hand gesture detection via MediaPipe → WebSocket → ESP32 OLED | Jupyter, Python, C++, ESP32 | [View →](https://github.com/Fadhlidoel/gesture-oled-esp32) |
-| **smart-attend-qr** | Real-Time QR Attendance System (BYOD) — privacy-first, self-hosted | TypeScript, Next.js, Supabase | [View →](https://github.com/Fadhlidoel/smart-attend-qr) |
+| **gesture-oled-esp32** | Real-time hand gesture detection via MediaPipe → WebSocket → ESP32 OLED | Jupyter, Python, C++, ESP32 | [View](https://github.com/Fadhlidoel/gesture-oled-esp32) |
+| **smart-attend-qr** | Real-Time QR Attendance System (BYOD) — privacy-first, self-hosted | TypeScript, Next.js, Supabase | [View](https://github.com/Fadhlidoel/smart-attend-qr) |
 
 
 </div>
